@@ -12,7 +12,9 @@
 \newcommand{\DisableEnglishAddOns}{\sysuenglishaddonsfalse}
 
 % 尽量使用系统中存在的字体
-\newfontfamily\sysuenglishfont{Times New Roman}[Ligatures=TeX]
+\IfFontExistsTF{Times New Roman}
+  {\newfontfamily\sysuenglishfont{Times New Roman}[Ligatures=TeX]}
+  {\newfontfamily\sysuenglishfont{TeX Gyre Termes}[Ligatures=TeX]}
 
 \providecommand{\englishcontentsname}{Contents}
 
