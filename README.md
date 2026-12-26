@@ -1,5 +1,11 @@
 # 2026 届中山大学航空航天学院硕士学位论文 latex 模板
 
+[SYSUThesis 模板合集](https://github.com/sysuthesis?tab=repositories) · [原仓库 CheapMeow/sysuthesis-AA-graduate-2026](https://github.com/CheapMeow/sysuthesis-AA-graduate-2026)
+
+**示例入口**　[main.tex](main.tex)。参考 [sysusetup.tex](sysusetup.tex) 与 add_ons.tex，其他年级请另行核对要求。编译前请检查 `XITS Math` 是否可用。
+
+本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
+
 ## 变更
 
 上游：[https://github.com/1FCENdoge/SYSUThesis](https://github.com/1FCENdoge/SYSUThesis)
